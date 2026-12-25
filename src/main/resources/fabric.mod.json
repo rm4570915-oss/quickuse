@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "quickuse",
+  "version": "${version}",
+  "name": "Quick Use",
+  "description": "Use an item from your inventory with a single key.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.quickuse.QuickUseClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

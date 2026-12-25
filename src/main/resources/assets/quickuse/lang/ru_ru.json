@@ -1,0 +1,9 @@
+{
+  "category.quickuse": "Quick Use",
+  "key.quickuse.use": "Использовать выбранный предмет",
+  "key.quickuse.assign": "Запомнить предмет в руке",
+  "message.quickuse.assigned": "Выбран предмет: %s",
+  "message.quickuse.empty_hand": "Возьмите предмет в руку",
+  "message.quickuse.not_assigned": "Сначала выберите предмет (по умолчанию G)",
+  "message.quickuse.not_found": "Предмета нет в инвентаре"
+}
