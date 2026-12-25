@@ -1,9 +1,12 @@
 {
-  "category.quickuse": "Quick Use",
-  "key.quickuse.use": "Использовать выбранный предмет",
-  "key.quickuse.assign": "Запомнить предмет в руке",
-  "message.quickuse.assigned": "Выбран предмет: %s",
-  "message.quickuse.empty_hand": "Возьмите предмет в руку",
-  "message.quickuse.not_assigned": "Сначала выберите предмет (по умолчанию G)",
-  "message.quickuse.not_found": "Предмета нет в инвентаре"
+  "screen.quickuse.title": "Клавиша для предмета",
+  "screen.quickuse.key": "Клавиша: %s",
+  "screen.quickuse.none": "нет",
+  "screen.quickuse.press": "Нажмите клавишу... (Esc - отмена)",
+  "screen.quickuse.mode.take": "Действие: взять в руку",
+  "screen.quickuse.mode.use": "Действие: использовать сразу",
+  "screen.quickuse.remove": "Убрать клавишу",
+  "screen.quickuse.done": "Готово",
+  "screen.quickuse.conflict": "Клавиша уже занята игрой: %s",
+  "message.quickuse.not_found": "Нет в инвентаре: %s"
 }

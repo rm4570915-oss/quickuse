@@ -5,6 +5,7 @@
   "name": "Quick Use",
   "description": "Use an item from your inventory with a single key.",
   "environment": "client",
+  "mixins": ["quickuse.mixins.json"],
   "entrypoints": { "client": ["com.example.quickuse.QuickUseClient"] },
   "depends": {
     "fabricloader": ">=0.16.9",

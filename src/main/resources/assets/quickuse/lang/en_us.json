@@ -1,9 +1,12 @@
 {
-  "category.quickuse": "Quick Use",
-  "key.quickuse.use": "Use selected item",
-  "key.quickuse.assign": "Remember held item",
-  "message.quickuse.assigned": "Selected item: %s",
-  "message.quickuse.empty_hand": "Hold an item first",
-  "message.quickuse.not_assigned": "Select an item first (default key: G)",
-  "message.quickuse.not_found": "Item is not in your inventory"
+  "screen.quickuse.title": "Item key",
+  "screen.quickuse.key": "Key: %s",
+  "screen.quickuse.none": "none",
+  "screen.quickuse.press": "Press a key... (Esc to cancel)",
+  "screen.quickuse.mode.take": "Action: take into hand",
+  "screen.quickuse.mode.use": "Action: use instantly",
+  "screen.quickuse.remove": "Remove key",
+  "screen.quickuse.done": "Done",
+  "screen.quickuse.conflict": "Key already used by the game: %s",
+  "message.quickuse.not_found": "Not in inventory: %s"
 }
